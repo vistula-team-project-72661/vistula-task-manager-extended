@@ -111,5 +111,5 @@ curl -X PATCH "https://<project-id>.supabase.co/rest/v1/tasks?id=eq.1" \
 
 ## Pull Requests
 
-- Partner's PR to this repository (statistics page): _add link_
-- My PR to partner's repository: _add link_
+- Partner's PR to this repository (statistics page): https://github.com/vistula-team-project-72661/vistula-task-manager-extended/pull/1
+- My PR to partner's repository: https://github.com/vistula-team-project-71604/vistula-task-manager-extended/pull/1
